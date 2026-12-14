@@ -4,7 +4,7 @@
 
 |Title|Type|Link|
 |:--|:--|:--|
-|End-to-End Physical AI With the Unitree G1|Tutorial|https://docs.nvidia.com/learning/physical-ai/gr00t-e2e-workflow/latest/index.html|
+|End-to-End Physical AI With the Unitree G1|Tutorial|https://docs.nvidia.com/learning/physical-ai/GR00T-e2e-workflow/latest/index.html|
 |Unitree Robotics|Github Repo Collection|https://github.com/unitreerobotics|
 |UnifoLM-VLA|GitHub Repo|https://github.com/unitreerobotics/unifolm-vla|
 |Unitree RL MJLab|GitHub Repo|https://github.com/unitreerobotics/unitree_rl_mjlab|
@@ -25,5 +25,5 @@
 
 |Title|Type|Link|
 |:--|:--|:--|
-|Physical AI|Tutorial|https://docs.nvidia.com/learning/physical-ai/gr00t-e2e-workflow/latest/index.html|
+|Physical AI|Tutorial|https://docs.nvidia.com/learning/physical-ai/GR00T-e2e-workflow/latest/index.html|
 |Physical AI|Overview|https://nvidia-physical-ai-robotics.pages.dev/en/ch04|
